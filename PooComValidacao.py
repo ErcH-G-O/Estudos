@@ -29,9 +29,9 @@ class Pessoa:
             f"Endereco: {self.endereco}\n"
         )
 
-#aqui criamos um objeto e de acordo com a nossa classe criada lá em cima,
+#aqui criamos um objeto de acordo com a nossa classe criada lá em cima,
 #ela será uma pessoa por isso p1 = Pessoa
-#esse "Pessoa" inserido no p1, é a mescla da classe com os atributos que passaremos para o objeto pessoa.
+#esse "Pessoa" inserido no p1, é a Class com os atributos que passaremos para o objeto pessoa.
 p1 = Pessoa(
     nome="Caroline",
     idade=19,
@@ -50,7 +50,7 @@ p2 = Pessoa(
     endereco="Guarujá-SP"
 )
 #Para visualização dos objetos no console, precisamos imprimir na tela com print()
-#A impressão na tela só funcionará se existir o __str__ ou algum motodo que seja possivel chamar.
+#A impressão na tela só funcionará se existir o __str__ ou algum metodo que seja possivel chamar.
 
 #exemplo:       def apresentar(self):
             #print(
